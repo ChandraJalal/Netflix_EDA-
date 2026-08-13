@@ -98,11 +98,11 @@ The following steps were performed before analysis:
 - `netflix_titles.csv` – Dataset
 - `README.md` – Project documentation
 
-## 📝 Conclusion
+## Conclusion
 
 This EDA provides an overview of Netflix's content and highlights important patterns related to content type, ratings, countries, genres, release years, and duration. It also helped in understanding how the Netflix catalog has changed over time.
 
-## 👤 Author
+## Author
 
 
 
