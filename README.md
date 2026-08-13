@@ -105,5 +105,12 @@ This EDA provides an overview of Netflix's content and highlights important patt
 ## 👤 Author
 CHANDRA JALAL (DATA SCIENTIST)
 
+
+
+
+
+
+
+
 **Chandra Jalal**  
 Data Science Student
